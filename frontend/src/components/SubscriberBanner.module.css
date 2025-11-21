@@ -1,0 +1,8 @@
+/* SubscriberBanner.module.css */
+.wrap{display:flex;gap:12px;align-items:center;background:linear-gradient(90deg,#fff7ed,#fffbeb);padding:12px;border-radius:12px;margin-top:16px}
+.left{font-weight:700;color:#92400e}
+.form{display:flex;gap:8px}
+.input{padding:8px 10px;border-radius:8px;border:1px solid #e5e7eb}
+.btn{background:#f97316;color:white;padding:8px 12px;border-radius:8px;border:none;cursor:pointer}
+.ok{color:green;margin-left:8px}
+.err{color:red;margin-left:8px}
